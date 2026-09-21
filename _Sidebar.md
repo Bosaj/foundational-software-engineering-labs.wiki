@@ -1,5 +1,11 @@
-### [[Home]]
+### 📖 Navigation
+* [[Home]]
+* [[Architecture]]
+* [[Getting-Started]]
+* [[Curriculum-Guide]]
 
-* **Repository**: [Bosaj/eniad-foundational-computing-labs](https://github.com/Bosaj/eniad-foundational-computing-labs)
-* **Institution**: ENIAD Berkane
-* **Cycle**: Ingénieur IA & Digital
+---
+### 🔗 External Links
+* [Main Repository](https://github.com/Bosaj)
+* [Project Board](https://github.com/users/Bosaj/projects/36)
+* [Author Portfolio](https://bosaj.vercel.app)
